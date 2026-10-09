@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 import { motion } from "framer-motion";
 import { ChevronRightIcon } from "lucide-react";
 import Link from "next/link";
-import React, { useRef } from "react";
+import React from "react";
 
 interface ResumeCardProps {
   logoUrl: string;
@@ -34,16 +34,6 @@ export const ResumeCard = ({
   rel,
 }: ResumeCardProps) => {
   const [isExpanded, setIsExpanded] = React.useState(false);
-  const [height, setHeight] = React.useState(0);
-  const contentRef = useRef<HTMLDivElement>(null);
-
-  React.useEffect(() => {
-    if (isExpanded && contentRef.current) {
-      setHeight(contentRef.current.scrollHeight);
-    } else {
-      setHeight(0);
-    }
-  }, [isExpanded, description]);
 
   const handleClick = (e: React.MouseEvent<HTMLAnchorElement, MouseEvent>) => {
     if (description) {
@@ -114,23 +104,22 @@ export const ResumeCard = ({
           </CardHeader>
           {description && (
             <motion.div
-              initial={{ opacity: 0, height: 0 }}
+              initial={false}
               animate={{
                 opacity: isExpanded ? 1 : 0,
-                height: isExpanded ? height : 0,
+                height: isExpanded ? "auto" : 0,
               }}
               transition={{
                 duration: 0.4,
                 ease: [0.16, 1, 0.3, 1],
               }}
-              style={{ overflow: "hidden" }}
-              className="text-xs sm:text-sm"
+              className="overflow-hidden text-xs sm:text-sm"
             >
-              <div ref={contentRef} className="pt-3 text-muted-foreground dark:text-neutral-300 font-sans leading-relaxed border-t border-black/[0.03] dark:border-white/[0.04] mt-3">
-                {description.split("\n").map((line, idx) => (
+              <div className="pt-3 pb-1 text-muted-foreground dark:text-neutral-300 font-sans leading-relaxed border-t border-black/[0.03] dark:border-white/[0.04] mt-3">
+                {description.split("\n").map((line, idx, lines) => (
                   <React.Fragment key={idx}>
                     {line}
-                    <br />
+                    {idx < lines.length - 1 && <br />}
                   </React.Fragment>
                 ))}
               </div>

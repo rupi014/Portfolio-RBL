@@ -81,11 +81,11 @@ export default function Page() {
   const skillsCategories = [
     {
       title: "⚔️ RED TEAM / PENTESTING",
-      skills: ["Kali Linux", "Metasploit", "BurpSuite", "Wireshark"]
+      skills: ["Kali Linux", "Metasploit", "BurpSuite", "Nmap", "Wireshark", "sqlmap", "Gobuster", "Hydra", "Hashcat", "Impacket"]
     },
     {
       title: "🛡️ BLUE TEAM / FORENSICS",
-      skills: ["PE Studio", "ILSpy", "Ghidra"]
+      skills: ["SIEM", "EDR", "Splunk", "Elastic", "Ghidra", "PE Studio", "ILSpy", "Volatility", "Autopsy", "YARA", "Sysmon"]
     },
     {
       title: "💻 FULL-STACK DEVELOPMENT",
@@ -201,8 +201,12 @@ export default function Page() {
                     Sobre mí
                   </h3>
                 </div>
-                <div className="prose max-w-full text-pretty font-sans text-xs sm:text-sm text-muted-foreground dark:text-neutral-300 leading-relaxed dark:prose-invert flex-grow">
-                  {DATA.summary}
+                <div className="prose max-w-full text-pretty font-sans text-xs sm:text-sm text-muted-foreground dark:text-neutral-300 leading-relaxed dark:prose-invert flex-grow space-y-3">
+                  {DATA.summary.split(/\n\s*\n/).map((paragraph, index) => (
+                    <p key={index} className="m-0">
+                      {paragraph.trim()}
+                    </p>
+                  ))}
                 </div>
                 <div className="mt-6 pt-4 border-t border-black/[0.03] dark:border-white/[0.04] flex items-center justify-between text-[10px] font-mono text-zinc-400 dark:text-zinc-500 select-none">
                   <span>SEC_PROFILE: COMPLIANT</span>

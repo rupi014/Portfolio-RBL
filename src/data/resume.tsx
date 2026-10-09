@@ -10,16 +10,30 @@ export const DATA = {
   description:
     "Técnico junior en ciberseguridad, integro mi formación en Full Stack y mi experiencia en el sector de la salud para aportar una perspectiva única. Me especializo en pentesting y análisis de vulnerabilidades para entornos robustos.",
   summary:
-    "Mi progresión profesional me ha conducido a la ciberseguridad, un área que me apasiona y a la que me gustaría dedicarme por completo. Comencé mi carrera como terapeuta ocupacional, donde adquirí habilidades de liderazgo y trabajo en equipo. Posteriormente, me adentré en el desarrollo Full Stack, construyendo soluciones web como una web personal y una para un equipo de eSports. Ahora, aplico este background único al pentesting y análisis de vulnerabilidades para proteger entornos digitales.",
+    "Analista de ciberseguridad en el SOC de Indra, dedicado a la detección, el análisis y la gestión de incidentes de seguridad. \n \n Mi camino hacia este sector no ha sido lineal, y creo que es una de mis fortalezas. Trabajé 5 años como terapeuta ocupacional, donde aprendí a liderar equipos y a explicar situaciones complejas con claridad. Después me formé en desarrollo Full Stack y, en 2025, completé el bootcamp de ciberseguridad de BBK Bootcamps, que me permitió dar el salto al sector. \n \n Tras esto, trabajé como Teacher Assistant en BBK Bootcamps, acompañando a alumnos en seguridad ofensiva y defensiva, una experiencia que reforzó mis conocimientos y mi capacidad para comunicarlos. Ahora me dedico a la operación defensiva: monitorización, triaje de alertas, gestión de incidentes y mejora de playbooks. \n \n Cuento con una base sólida en pentesting y análisis de vulnerabilidades, y con las certificaciones eWPT, eJPTv2, CEHPC, LCSPC e ISO/IEC 27001:2022 Lead Auditor. \n \n Me motiva seguir aprendiendo y proteger entornos digitales desde la técnica y la comunicación.",
   avatarUrl: "/me.jpg",
   skills: [
     "Kali Linux",
     "Metasploit",
     "BurpSuite",
+    "Nmap",
     "Wireshark",
+    "sqlmap",
+    "Gobuster",
+    "Hydra",
+    "Hashcat",
+    "Impacket",
+    "SIEM",
+    "EDR",
+    "Splunk",
+    "Elastic",
     "PE Studio",
     "ILSpy",
     "Ghidra",
+    "Volatility",
+    "Autopsy",
+    "YARA",
+    "Sysmon",
     "HTML",
     "SCSS/SASS",
     "JavaScript",
@@ -75,6 +89,17 @@ export const DATA = {
 
   work: [
     {
+      company: "IndraMind Cibersecurity",
+      href: "https://www.indramind.com/en",
+      badges: [],
+      location: "Bilbao",
+      title: "Cibersecurity Analyst L1",
+      logoUrl: "/minsaitcyber_logo.jpg",
+      start: "Oct 2026",
+      end: "Actualidad",
+      description: "Analista de Seguridad L1 en el SOC/CSIRT de Indra, prestando servicio a Iberdrola. Monitorización y detección de amenazas mediante herramientas SIEM y EDR, realizando triaje y análisis inicial de alertas para distinguir falsos positivos de incidentes reales.\n \n Apertura, documentación y seguimiento de incidentes de seguridad en el sistema de ticketing, con escalado a niveles superiores según criticidad y procedimientos establecidos. \n \n Comunicación directa con el cliente durante la gestión de incidentes, trasladando el estado y el impacto de forma clara y precisa."
+    },
+    {
       company: "BBK Bootcamp by The Bridge",
       href: "https://bbkbootcamps.thebridge.tech/ciberseguridad",
       badges: [],
@@ -82,7 +107,7 @@ export const DATA = {
       title: "Teacher Assistant en Ciberseguridad",
       logoUrl: "/bridge.png",
       start: "Feb 2026",
-      end: "Actualidad",
+      end: "Oct 2026",
       description: "Teaching Assistant en bootcamp de ciberseguridad, con foco en el acompañamiento cercano al estudiantado y la resolución de problemas técnicos durante todo el proceso formativo; dar soporte al Lead Instructor en la gestión diaria del aula y la organización de contenidos, resolver dudas de primer nivel sobre ejercicios, proyectos y conceptos clave, guiar al alumnado en la depuración de errores y la comprensión de buenas prácticas. \n \n Asegurar el acceso de todo el grupo a recursos y grabaciones tanto en presencial como en remoto, colaborar en la corrección y el feedback continuo y contribuir a un entorno de aprendizaje seguro, motivador y orientado a que cada estudiante alcance los objetivos del programa."
     },
     {
