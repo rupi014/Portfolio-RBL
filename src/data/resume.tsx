@@ -8,7 +8,7 @@ export const DATA = {
   location: "Portugalete, Vizcaya",
   locationLink: "https://www.google.com/maps/place/Portugalete",
   description:
-    "Técnico junior en ciberseguridad, integro mi formación en Full Stack y mi experiencia en el sector de la salud para aportar una perspectiva única. Me especializo en pentesting y análisis de vulnerabilidades para entornos robustos.",
+    "Analista SOC en Indra, centrado en la detección y gestión de incidentes de seguridad. Combino una base sólida en pentesting con experiencia formando en ciberseguridad, y un camino no lineal desde la terapia ocupacional que me aporta liderazgo y comunicación.",
   summary:
     "Analista de ciberseguridad en el SOC de Indra, dedicado a la detección, el análisis y la gestión de incidentes de seguridad. \n \n Mi camino hacia este sector no ha sido lineal, y creo que es una de mis fortalezas. Trabajé 5 años como terapeuta ocupacional, donde aprendí a liderar equipos y a explicar situaciones complejas con claridad. Después me formé en desarrollo Full Stack y, en 2025, completé el bootcamp de ciberseguridad de BBK Bootcamps, que me permitió dar el salto al sector. \n \n Tras esto, trabajé como Teacher Assistant en BBK Bootcamps, acompañando a alumnos en seguridad ofensiva y defensiva, una experiencia que reforzó mis conocimientos y mi capacidad para comunicarlos. Ahora me dedico a la operación defensiva: monitorización, triaje de alertas, gestión de incidentes y mejora de playbooks. \n \n Cuento con una base sólida en pentesting y análisis de vulnerabilidades, y con las certificaciones eWPT, eJPTv2, CEHPC, LCSPC e ISO/IEC 27001:2022 Lead Auditor. \n \n Me motiva seguir aprendiendo y proteger entornos digitales desde la técnica y la comunicación.",
   avatarUrl: "/me.jpg",

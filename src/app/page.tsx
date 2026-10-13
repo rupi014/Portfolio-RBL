@@ -131,10 +131,7 @@ export default function Page() {
                 <div className="absolute inset-0 bg-gradient-to-t from-emerald-950/25 via-transparent to-transparent pointer-events-none" />
               </div>
               {/* Status badge */}
-              <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 flex items-center gap-1.5 bg-zinc-900/90 border border-emerald-500/25 text-emerald-400 text-[10px] font-mono font-bold px-3 py-1 rounded-full backdrop-blur-sm shadow-lg whitespace-nowrap">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                DISPONIBLE
-              </div>
+              
             </div>
           </BlurFade>
 
