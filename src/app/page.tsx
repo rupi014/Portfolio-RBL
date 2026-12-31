@@ -304,110 +304,6 @@ export default function Page() {
         </div>
       </section>
 
-      {/* PROJECTS SECTION */}
-      <section id="projects" className="w-full">
-        <div className="space-y-8 w-full py-2">
-          <BlurFade delay={BLUR_FADE_DELAY * 6}>
-            <div className="flex flex-col items-center justify-center space-y-3 text-center">
-              <div className="inline-block rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 px-3.5 py-1 text-xs font-mono tracking-widest uppercase">
-                PORTAFOLIO_TRABAJOS
-              </div>
-              <h2 className="text-3xl font-extrabold tracking-tighter sm:text-4xl md:text-5xl text-foreground dark:text-white">
-                Mira mis últimos proyectos
-              </h2>
-              <p className="text-muted-foreground dark:text-neutral-400 text-sm sm:text-base max-w-[650px] leading-relaxed">
-                He trabajado en diversos proyectos especializados, desde auditorías de ciberseguridad, análisis forense de malware e ingeniería inversa, hasta el desarrollo de aplicaciones web completas.
-              </p>
-            </div>
-          </BlurFade>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl mx-auto pt-4">
-            {DATA.projects.map((project, id) => (
-              <BlurFade
-                key={project.title}
-                delay={BLUR_FADE_DELAY * 7 + id * 0.05}
-              >
-                <ProjectCard
-                  href={project.href}
-                  key={project.title}
-                  title={project.title}
-                  description={project.description}
-                  dates={project.dates}
-                  tags={project.technologies}
-                  image={project.image}
-                  video={project.video}
-                  links={project.links}
-                />
-              </BlurFade>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CERTIFICATIONS (HOLOGRAPHIC CREDENTIALS GRID) */}
-      <section id="certifications" className="w-full">
-        <div className="space-y-8">
-          <BlurFade delay={BLUR_FADE_DELAY * 8}>
-            <div className="flex flex-col items-center justify-center space-y-3 text-center">
-              <div className="inline-block rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 px-3.5 py-1 text-xs font-mono tracking-widest uppercase">
-                CREDENCY_DEPLOYS
-              </div>
-              <h2 className="text-3xl font-extrabold tracking-tighter sm:text-4xl text-foreground dark:text-white">
-                Certificaciones Oficiales
-              </h2>
-              <p className="text-muted-foreground dark:text-neutral-400 text-sm sm:text-base max-w-[650px] leading-relaxed">
-                Credenciales validadas internacionalmente que certifican competencias avanzadas en pentesting, análisis de seguridad y gestión en la nube.
-              </p>
-            </div>
-          </BlurFade>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-4xl mx-auto pt-4">
-            {DATA.certifications.map((certification, id) => (
-              <BlurFade
-                key={certification.title}
-                delay={BLUR_FADE_DELAY * 9 + id * 0.05}
-              >
-                <Link
-                  href={certification.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block group"
-                >
-                  <div className="cyber-glow-card rounded-2xl p-4 flex items-center justify-between border border-black/[0.04] dark:border-white/[0.05] hover:border-emerald-500/20 dark:hover:shadow-[0_0_20px_rgba(16,185,129,0.04)] transition-all duration-300 h-full">
-                    <div className="flex items-center gap-4">
-                      <Avatar className="size-12 border border-black/5 dark:border-white/10 rounded-xl bg-white dark:bg-zinc-900 p-1 flex-none shadow-sm group-hover:scale-105 transition-transform duration-300">
-                        <AvatarImage
-                          src={certification.logoUrl}
-                          alt={certification.issuer}
-                          className="object-contain"
-                        />
-                        <AvatarFallback className="font-mono text-sm font-bold bg-muted">{certification.issuer[0]}</AvatarFallback>
-                      </Avatar>
-                      <div className="space-y-1">
-                        <h4 className="text-sm font-bold tracking-tight text-foreground dark:text-white group-hover:text-emerald-400 transition-colors leading-tight">
-                          {certification.title}
-                        </h4>
-                        <p className="text-xs text-neutral-500 dark:text-neutral-400 font-medium">
-                          {certification.issuer}
-                        </p>
-                      </div>
-                    </div>
-                    <div className="flex flex-col items-end justify-between gap-y-2 pl-2 flex-none">
-                      <span className="text-[10px] font-mono text-muted-foreground px-2 py-0.5 rounded bg-black/5 dark:bg-white/5">
-                        {certification.date}
-                      </span>
-                      <span className="text-[10px] text-emerald-500 font-mono tracking-tighter opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center gap-1 font-bold">
-                        VER <ExternalLink className="size-2.5" />
-                      </span>
-                    </div>
-                  </div>
-                </Link>
-              </BlurFade>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* TIMELINES: WORK & EDUCATION (SIDE BY SIDE ON DESKTOP) */}
       <section id="experience-education" className="w-full">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12">
@@ -481,6 +377,110 @@ export default function Page() {
             </div>
           </div>
 
+        </div>
+      </section>
+
+      {/* CERTIFICATIONS (HOLOGRAPHIC CREDENTIALS GRID) */}
+      <section id="certifications" className="w-full">
+        <div className="space-y-8">
+          <BlurFade delay={BLUR_FADE_DELAY * 8}>
+            <div className="flex flex-col items-center justify-center space-y-3 text-center">
+              <div className="inline-block rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 px-3.5 py-1 text-xs font-mono tracking-widest uppercase">
+                CREDENCY_DEPLOYS
+              </div>
+              <h2 className="text-3xl font-extrabold tracking-tighter sm:text-4xl text-foreground dark:text-white">
+                Certificaciones Oficiales
+              </h2>
+              <p className="text-muted-foreground dark:text-neutral-400 text-sm sm:text-base max-w-[650px] leading-relaxed">
+                Credenciales validadas internacionalmente que certifican competencias avanzadas en pentesting, análisis de seguridad y gestión en la nube.
+              </p>
+            </div>
+          </BlurFade>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-4xl mx-auto pt-4">
+            {DATA.certifications.map((certification, id) => (
+              <BlurFade
+                key={certification.title}
+                delay={BLUR_FADE_DELAY * 9 + id * 0.05}
+              >
+                <Link
+                  href={certification.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block group"
+                >
+                  <div className="cyber-glow-card rounded-2xl p-4 flex items-center justify-between border border-black/[0.04] dark:border-white/[0.05] hover:border-emerald-500/20 dark:hover:shadow-[0_0_20px_rgba(16,185,129,0.04)] transition-all duration-300 h-full">
+                    <div className="flex items-center gap-4">
+                      <Avatar className="size-12 border border-black/5 dark:border-white/10 rounded-xl bg-white dark:bg-zinc-900 p-1 flex-none shadow-sm group-hover:scale-105 transition-transform duration-300">
+                        <AvatarImage
+                          src={certification.logoUrl}
+                          alt={certification.issuer}
+                          className="object-contain"
+                        />
+                        <AvatarFallback className="font-mono text-sm font-bold bg-muted">{certification.issuer[0]}</AvatarFallback>
+                      </Avatar>
+                      <div className="space-y-1">
+                        <h4 className="text-sm font-bold tracking-tight text-foreground dark:text-white group-hover:text-emerald-400 transition-colors leading-tight">
+                          {certification.title}
+                        </h4>
+                        <p className="text-xs text-neutral-500 dark:text-neutral-400 font-medium">
+                          {certification.issuer}
+                        </p>
+                      </div>
+                    </div>
+                    <div className="flex flex-col items-end justify-between gap-y-2 pl-2 flex-none">
+                      <span className="text-[10px] font-mono text-muted-foreground px-2 py-0.5 rounded bg-black/5 dark:bg-white/5">
+                        {certification.date}
+                      </span>
+                      <span className="text-[10px] text-emerald-500 font-mono tracking-tighter opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center gap-1 font-bold">
+                        VER <ExternalLink className="size-2.5" />
+                      </span>
+                    </div>
+                  </div>
+                </Link>
+              </BlurFade>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* PROJECTS SECTION */}
+      <section id="projects" className="w-full">
+        <div className="space-y-8 w-full py-2">
+          <BlurFade delay={BLUR_FADE_DELAY * 6}>
+            <div className="flex flex-col items-center justify-center space-y-3 text-center">
+              <div className="inline-block rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 px-3.5 py-1 text-xs font-mono tracking-widest uppercase">
+                PORTAFOLIO_TRABAJOS
+              </div>
+              <h2 className="text-3xl font-extrabold tracking-tighter sm:text-4xl md:text-5xl text-foreground dark:text-white">
+                Algunos de mis proyectos
+              </h2>
+              <p className="text-muted-foreground dark:text-neutral-400 text-sm sm:text-base max-w-[650px] leading-relaxed">
+                He trabajado en diversos proyectos especializados, desde auditorías de ciberseguridad, análisis forense de malware e ingeniería inversa, hasta el desarrollo de aplicaciones web completas.
+              </p>
+            </div>
+          </BlurFade>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl mx-auto pt-4">
+            {DATA.projects.map((project, id) => (
+              <BlurFade
+                key={project.title}
+                delay={BLUR_FADE_DELAY * 7 + id * 0.05}
+              >
+                <ProjectCard
+                  href={project.href}
+                  key={project.title}
+                  title={project.title}
+                  description={project.description}
+                  dates={project.dates}
+                  tags={project.technologies}
+                  image={project.image}
+                  video={project.video}
+                  links={project.links}
+                />
+              </BlurFade>
+            ))}
+          </div>
         </div>
       </section>
 
