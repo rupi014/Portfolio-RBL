@@ -299,13 +299,6 @@ export const DATA = {
       date: "Sep 2025",
     },
     {
-      title: "Certified ISO 27001 Foundation - I27001F™",
-      issuer: "Certiprof",
-      href: "",
-      logoUrl: "",
-      date: "Sep 2025",
-    },
-    {
       title: "Google Cybersecurity Professional Certificate V2",
       issuer: "Google",
       href: "https://www.credly.com/badges/f68a2936-db07-459d-8c48-a8932e3ec7e1/public_url",
