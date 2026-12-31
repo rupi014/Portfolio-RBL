@@ -2,7 +2,7 @@
 
 ¡Bienvenido a mi portafolio!
 
-Este es un espacio donde comparto algunos de mis proyectos y experiencias en el mundo de la programación y desarrollo web. Aquí encontrarás ejemplos de mi trabajo.
+Este es un espacio donde comparto algunos de mis proyectos y experiencias en ciberseguridad y desarrollo web. Aquí encontrarás ejemplos de mi trabajo.
 https://portfolio-rbl.netlify.app/
 
 ## Proyectos Destacados
@@ -17,7 +17,7 @@ https://portfolio-rbl.netlify.app/
 
 ## Sobre Mí
 
-Soy un apasionado de la tecnología y la programación. Cada proyecto que realizo refleja mi dedicación por aprender y mejorar continuamente. Mi objetivo es contribuir de manera positiva a través de soluciones innovadoras.
+Soy analista de ciberseguridad en IndraMind Cybersecurity para el CSIRT Global de Iberdrola. Me dedico a la monitorización, el triaje de alertas y la gestión de incidentes con SIEM y EDR, con una base ofensiva respaldada por las certificaciones eWPT y eJPTv2.
 
 ---
 

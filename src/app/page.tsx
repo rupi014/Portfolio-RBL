@@ -40,10 +40,12 @@ function TerminalWidget() {
           <span className="text-white">get --details</span>
         </p>
         <div className="pl-3 text-zinc-300 space-y-1 break-words">
-          <p><span className="text-emerald-500 font-bold">[PERFIL]</span> Jr. Cybersecurity & Full Stack</p>
+          <p><span className="text-emerald-500 font-bold">[PERFIL]</span> Analista de Ciberseguridad</p>
+          <p><span className="text-emerald-500 font-bold">[EMPRESA]</span> IndraMind Cybersecurity</p>
+          <p><span className="text-emerald-500 font-bold">[SERVICIO]</span> CSIRT Global de Iberdrola</p>
           <p><span className="text-emerald-500 font-bold">[NODO]</span> Portugalete, Vizcaya (ESP)</p>
-          <p><span className="text-emerald-500 font-bold">[FOCO]</span> Pentesting Web & Malware</p>
-          <p><span className="text-emerald-500 font-bold">[SHELL]</span> Bash / Python / React</p>
+          <p><span className="text-emerald-500 font-bold">[FOCO]</span> SIEM / EDR / Incidentes</p>
+          <p><span className="text-emerald-500 font-bold">[SHELL]</span> Bash / Python</p>
         </div>
 
         <p className="flex items-center gap-1.5 mt-3">
@@ -80,16 +82,20 @@ export default function Page() {
   // Grouping skills for the Bento Grid section
   const skillsCategories = [
     {
+      title: "🚨 SOC / CSIRT",
+      skills: ["SIEM", "EDR", "CrowdStrike", "Microsoft Defender", "QRadar", "Google SecOps", "ExtraHop", "Akamai", "Azure", "APIMatic", "Gestión de incidentes"]
+    },
+    {
+      title: "🛡️ BLUE TEAM / FORENSE",
+      skills: ["Splunk", "Elastic", "Ghidra", "PE Studio", "ILSpy", "Volatility", "Autopsy", "YARA", "Sysmon"]
+    },
+    {
       title: "⚔️ RED TEAM / PENTESTING",
       skills: ["Kali Linux", "Metasploit", "BurpSuite", "Nmap", "Wireshark", "sqlmap", "Gobuster", "Hydra", "Hashcat", "Impacket"]
     },
     {
-      title: "🛡️ BLUE TEAM / FORENSICS",
-      skills: ["SIEM", "EDR", "Splunk", "Elastic", "Ghidra", "PE Studio", "ILSpy", "Volatility", "Autopsy", "YARA", "Sysmon"]
-    },
-    {
       title: "💻 FULL-STACK DEVELOPMENT",
-      skills: ["React", "JavaScript", "Node.js", "Express", "Python", "FastAPI", "Flask", "HTML", "SCSS/SASS"]
+      skills: ["React", "JavaScript", "Node.js", "Express", "Python", "Bash", "FastAPI", "Flask", "HTML", "SCSS/SASS"]
     },
     {
       title: "🗄️ DATABASES & DEV TOOLS",
@@ -147,7 +153,7 @@ export default function Page() {
               <BlurFadeText
                 className="text-base sm:text-lg font-bold tracking-tight text-emerald-400 font-mono"
                 delay={BLUR_FADE_DELAY * 2}
-                text="Técnico en Ciberseguridad"
+                text="Analista de Ciberseguridad"
               />
             </div>
 
@@ -179,6 +185,44 @@ export default function Page() {
         </div>
       </section>
 
+      {/* CURRENT ROLE */}
+      <section id="current-role" className="w-full">
+        <BlurFade delay={BLUR_FADE_DELAY * 4}>
+          <div className="cyber-glow-card rounded-3xl p-6 sm:p-8 border border-black/[0.04] dark:border-emerald-500/20">
+            <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+              <Avatar className="size-14 rounded-xl border border-black/5 dark:border-white/10 flex-none">
+                <AvatarImage src={DATA.currentRole.logoUrl} alt={DATA.currentRole.company} className="object-cover" />
+                <AvatarFallback className="rounded-xl font-mono font-bold">{DATA.currentRole.company[0]}</AvatarFallback>
+              </Avatar>
+              <div className="flex-grow space-y-1">
+                <p className="text-[10px] font-mono font-bold text-emerald-500 tracking-widest uppercase">Puesto actual</p>
+                <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-foreground dark:text-white">
+                  {DATA.currentRole.title}
+                </h2>
+                <p className="text-sm text-muted-foreground dark:text-neutral-300">
+                  <Link href={DATA.currentRole.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-emerald-400 hover:underline">
+                    {DATA.currentRole.company}
+                  </Link>
+                  {" "}para el <strong className="text-foreground dark:text-white">{DATA.currentRole.client}</strong>
+                </p>
+              </div>
+              <div className="text-xs font-mono text-muted-foreground sm:text-right space-y-1 flex-none">
+                <p>{DATA.currentRole.start} - Actualidad</p>
+                <p>{DATA.currentRole.location}</p>
+              </div>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6 pt-6 border-t border-black/[0.03] dark:border-white/[0.06]">
+              {DATA.currentRole.responsibilities.map((item) => (
+                <div key={item.title} className="space-y-1.5">
+                  <h3 className="text-sm font-bold text-foreground dark:text-white">{item.title}</h3>
+                  <p className="text-xs sm:text-sm text-muted-foreground dark:text-neutral-300 leading-relaxed">{item.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </BlurFade>
+      </section>
+
       {/* DASHBOARD: BENTO GRID SECTION (ABOUT & SKILLS) */}
       <section id="bento-dashboard" className="w-full">
         <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
@@ -205,6 +249,10 @@ export default function Page() {
                     </p>
                   ))}
                 </div>
+                <p className="mt-6 text-xs sm:text-sm text-muted-foreground dark:text-neutral-300">
+                  <span className="font-bold text-foreground dark:text-white">Idiomas: </span>
+                  {DATA.languages.map((l) => `${l.name} (${l.level})`).join(" · ")}
+                </p>
                 <div className="mt-6 pt-4 border-t border-black/[0.03] dark:border-white/[0.04] flex items-center justify-between text-[10px] font-mono text-zinc-400 dark:text-zinc-500 select-none">
                   <span>SEC_PROFILE: COMPLIANT</span>
                   <span>INIT_VER: 0.1.0</span>
@@ -314,17 +362,8 @@ export default function Page() {
           </BlurFade>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-4xl mx-auto pt-4">
-            {DATA.certifications.map((certification, id) => (
-              <BlurFade
-                key={certification.title}
-                delay={BLUR_FADE_DELAY * 9 + id * 0.05}
-              >
-                <Link
-                  href={certification.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block group"
-                >
+            {DATA.certifications.map((certification, id) => {
+              const card = (
                   <div className="cyber-glow-card rounded-2xl p-4 flex items-center justify-between border border-black/[0.04] dark:border-white/[0.05] hover:border-emerald-500/20 dark:hover:shadow-[0_0_20px_rgba(16,185,129,0.04)] transition-all duration-300 h-full">
                     <div className="flex items-center gap-4">
                       <Avatar className="size-12 border border-black/5 dark:border-white/10 rounded-xl bg-white dark:bg-zinc-900 p-1 flex-none shadow-sm group-hover:scale-105 transition-transform duration-300">
@@ -348,14 +387,34 @@ export default function Page() {
                       <span className="text-[10px] font-mono text-muted-foreground px-2 py-0.5 rounded bg-black/5 dark:bg-white/5">
                         {certification.date}
                       </span>
-                      <span className="text-[10px] text-emerald-500 font-mono tracking-tighter opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center gap-1 font-bold">
-                        VER <ExternalLink className="size-2.5" />
-                      </span>
+                      {certification.href && (
+                        <span className="text-[10px] text-emerald-500 font-mono tracking-tighter opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center gap-1 font-bold">
+                          VER <ExternalLink className="size-2.5" />
+                        </span>
+                      )}
                     </div>
                   </div>
-                </Link>
+              );
+              return (
+              <BlurFade
+                key={certification.title}
+                delay={BLUR_FADE_DELAY * 9 + id * 0.05}
+              >
+                {certification.href ? (
+                  <Link
+                    href={certification.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block group"
+                  >
+                    {card}
+                  </Link>
+                ) : (
+                  <div className="group">{card}</div>
+                )}
               </BlurFade>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

@@ -4,15 +4,50 @@ import { HomeIcon, NotebookIcon } from "lucide-react";
 export const DATA = {
   name: "Rubens Ballester Lillo",
   initials: "RBL",
-  url: "https://dillion.io",
+  url: "https://portfolio-rbl.netlify.app",
   location: "Portugalete, Vizcaya",
   locationLink: "https://www.google.com/maps/place/Portugalete",
   description:
-    "Analista SOC en Indra, centrado en la detección y gestión de incidentes de seguridad. Combino una base sólida en pentesting con experiencia formando en ciberseguridad, y un camino no lineal desde la terapia ocupacional que me aporta liderazgo y comunicación.",
+    "Analista de ciberseguridad en IndraMind Cybersecurity para el CSIRT Global de Iberdrola. Monitorizo amenazas, hago triaje de alertas y gestiono incidentes con SIEM y EDR, combinando visión defensiva y ofensiva.",
   summary:
-    "Analista de ciberseguridad en el SOC de Indra, dedicado a la detección, el análisis y la gestión de incidentes de seguridad. \n \n Mi camino hacia este sector no ha sido lineal, y creo que es una de mis fortalezas. Trabajé 5 años como terapeuta ocupacional, donde aprendí a liderar equipos y a explicar situaciones complejas con claridad. Después me formé en desarrollo Full Stack y, en 2025, completé el bootcamp de ciberseguridad de BBK Bootcamps, que me permitió dar el salto al sector. \n \n Tras esto, trabajé como Teacher Assistant en BBK Bootcamps, acompañando a alumnos en seguridad ofensiva y defensiva, una experiencia que reforzó mis conocimientos y mi capacidad para comunicarlos. Ahora me dedico a la operación defensiva: monitorización, triaje de alertas, gestión de incidentes y mejora de playbooks. \n \n Cuento con una base sólida en pentesting y análisis de vulnerabilidades, y con las certificaciones eWPT, eJPTv2, CEHPC, LCSPC e ISO/IEC 27001:2022 Lead Auditor. \n \n Me motiva seguir aprendiendo y proteger entornos digitales desde la técnica y la comunicación.",
+    "Soy analista de ciberseguridad en IndraMind Cybersecurity, donde formo parte del servicio para el CSIRT Global de Iberdrola. Mi día a día es la operación defensiva: monitorización y detección de amenazas con SIEM y EDR, triaje de alertas, gestión y escalado de incidentes y comunicación directa con el cliente. \n \n Complemento esa visión defensiva con una base ofensiva en pentesting y análisis de vulnerabilidades, respaldada por las certificaciones eWPT y eJPTv2, además de CEHPC, LCSPC e ISO/IEC 27001:2022 Lead Auditor. \n \n Antes trabajé como Teaching Assistant en el bootcamp de ciberseguridad de BBK Bootcamp by The Bridge, el mismo en el que me formé en 2025 tras pasar por el desarrollo Full Stack. Acompañar al alumnado en seguridad ofensiva y defensiva reforzó mis conocimientos y mi capacidad para comunicarlos. \n \n Mi camino no ha sido lineal, y creo que es una de mis fortalezas: mi etapa como terapeuta ocupacional, liderando equipos, me aporta pensamiento crítico, comunicación y calma ante las crisis.",
   avatarUrl: "/me.jpg",
+  languages: [
+    { name: "Inglés", level: "B2" },
+    { name: "Euskera", level: "A2" }
+  ],
+  currentRole: {
+    title: "Analista de Ciberseguridad",
+    company: "IndraMind Cybersecurity",
+    client: "CSIRT Global de Iberdrola",
+    href: "https://www.indramind.com/en",
+    logoUrl: "/minsaitcyber_logo.jpg",
+    start: "Oct 2026",
+    location: "Bilbao · Presencial",
+    responsibilities: [
+      {
+        title: "Monitorización y triaje",
+        description: "Detección de amenazas con SIEM y EDR, con triaje y análisis inicial de alertas para distinguir falsos positivos de incidentes reales."
+      },
+      {
+        title: "Gestión de incidentes",
+        description: "Apertura, documentación y seguimiento en el sistema de ticketing, con escalado según criticidad y procedimientos establecidos."
+      },
+      {
+        title: "Comunicación con el cliente",
+        description: "Contacto directo durante la gestión de incidentes, trasladando el estado y el impacto de forma clara y precisa."
+      }
+    ]
+  },
   skills: [
+    "CrowdStrike",
+    "Microsoft Defender",
+    "QRadar",
+    "Google SecOps",
+    "ExtraHop",
+    "Akamai",
+    "Azure",
+    "APIMatic",
     "Kali Linux",
     "Metasploit",
     "BurpSuite",
@@ -89,25 +124,25 @@ export const DATA = {
 
   work: [
     {
-      company: "IndraMind Cibersecurity",
+      company: "IndraMind Cybersecurity",
       href: "https://www.indramind.com/en",
       badges: [],
       location: "Bilbao",
-      title: "Cibersecurity Analyst L1",
+      title: "Analista de Ciberseguridad - CSIRT Global de Iberdrola",
       logoUrl: "/minsaitcyber_logo.jpg",
       start: "Oct 2026",
       end: "Actualidad",
-      description: "Analista de Seguridad L1 en el SOC/CSIRT de Indra, prestando servicio a Iberdrola. Monitorización y detección de amenazas mediante herramientas SIEM y EDR, realizando triaje y análisis inicial de alertas para distinguir falsos positivos de incidentes reales.\n \n Apertura, documentación y seguimiento de incidentes de seguridad en el sistema de ticketing, con escalado a niveles superiores según criticidad y procedimientos establecidos. \n \n Comunicación directa con el cliente durante la gestión de incidentes, trasladando el estado y el impacto de forma clara y precisa."
+      description: "Analista de Seguridad en IndraMind Cybersecurity para el CSIRT Global de Iberdrola. \n \n Monitorización y detección de amenazas mediante herramientas SIEM y EDR, realizando triaje y análisis inicial de alertas para distinguir falsos positivos de incidentes reales.\n \n Apertura, documentación y seguimiento de incidentes de seguridad en el sistema de ticketing, con escalado a niveles superiores según criticidad y procedimientos establecidos. \n \n Comunicación directa con el cliente durante la gestión de incidentes, trasladando el estado y el impacto de forma clara y precisa."
     },
     {
       company: "BBK Bootcamp by The Bridge",
       href: "https://bbkbootcamps.thebridge.tech/ciberseguridad",
       badges: [],
       location: "Bilbao",
-      title: "Teacher Assistant en Ciberseguridad",
+      title: "Teaching Assistant en Ciberseguridad",
       logoUrl: "/bridge.png",
       start: "Feb 2026",
-      end: "Oct 2026",
+      end: "Sep 2026",
       description: "Teaching Assistant en bootcamp de ciberseguridad, con foco en el acompañamiento cercano al estudiantado y la resolución de problemas técnicos durante todo el proceso formativo; dar soporte al Lead Instructor en la gestión diaria del aula y la organización de contenidos, resolver dudas de primer nivel sobre ejercicios, proyectos y conceptos clave, guiar al alumnado en la depuración de errores y la comprensión de buenas prácticas. \n \n Asegurar el acceso de todo el grupo a recursos y grabaciones tanto en presencial como en remoto, colaborar en la corrección y el feedback continuo y contribuir a un entorno de aprendizaje seguro, motivador y orientado a que cada estudiante alcance los objetivos del programa."
     },
     {
@@ -261,6 +296,13 @@ export const DATA = {
       issuer: "Certiprof",
       href: "https://www.credly.com/badges/7d23361d-4044-48c7-b838-c266cfa28e40/linked_in_profile",
       logoUrl: "/le-iso.png",
+      date: "Sep 2025",
+    },
+    {
+      title: "Certified ISO 27001 Foundation - I27001F™",
+      issuer: "Certiprof",
+      href: "",
+      logoUrl: "",
       date: "Sep 2025",
     },
     {
