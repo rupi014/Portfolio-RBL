@@ -105,13 +105,6 @@ export const DATA = {
 
         navbar: true,
       },
-      X: {
-        name: "X",
-        url: "https://x.com/rupidev",
-        icon: Icons.x,
-
-        navbar: true,
-      },
       email: {
         name: "Send Email",
         url: "#",
